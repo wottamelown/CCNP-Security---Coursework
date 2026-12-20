@@ -19,7 +19,62 @@
 
 -- Deployment Steps -- 
 
-<img width="1010" height="1716" alt="image" src="https://github.com/user-attachments/assets/b877c113-5869-4ef4-b547-e5bbab15bad4" />
+<img width="600" height="800" alt="image" src="https://github.com/user-attachments/assets/b877c113-5869-4ef4-b547-e5bbab15bad4" />
 
--- First we will 
+-- First we will access the CLI and the use the following commands 
+
+enable
+configure terminal
+hostname HQ-FW-P
+
+! --- WAN toward HQ-EDGE ---
+interface GigabitEthernet0/0
+ nameif WAN
+ security-level 0
+ ip address 10.123.0.1 255.255.255.0
+ no shutdown
+exit
+
+! --- DMZ ---
+interface GigabitEthernet0/2
+ nameif DMZ
+ security-level 50
+ ip address 10.200.200.1 255.255.255.0
+ no shutdown
+exit
+
+! --- LAN trunk physical interface ---
+interface GigabitEthernet0/3
+ no shutdown
+exit
+
+! --- LAN subinterface VLAN 100 (CXO) ---
+interface GigabitEthernet0/3.100
+ vlan 100
+ nameif LAN100
+ security-level 100
+ ip address 10.100.100.1 255.255.255.0
+exit
+
+! --- LAN subinterface VLAN 60 (IT) ---
+interface GigabitEthernet0/3.60
+ vlan 60
+ nameif LAN60
+ security-level 100
+ ip address 10.60.60.1 255.255.255.0
+exit
+
+<img width="1598" height="788" alt="image" src="https://github.com/user-attachments/assets/141a22e8-d120-417f-bde5-c4747d1e3d1b" />
+
+<img width="799" height="394" alt="image" src="https://github.com/user-attachments/assets/4ec10235-854e-4aea-b805-888af5b2adda" />
+
+<img width="1248" height="754" alt="image" src="https://github.com/user-attachments/assets/b17f153e-466d-4627-8aec-36cbec6767a4" />
+
+<img width="1436" height="754" alt="image" src="https://github.com/user-attachments/assets/c2f02205-1c03-4a41-8629-7f329719482c" />
+
+-- Here the command to check the interface IP is " show int ip br " reversed to routers/switches. 
+
+
+
+
 
