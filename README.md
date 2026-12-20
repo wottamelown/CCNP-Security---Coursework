@@ -16,4 +16,10 @@
 - Then we got the application layer firewall NGFW. Using these we could differentiate the Zoom traffic or Google meet traffic. So it used to work on L7 as well.
 
 - Cisco ASA (Adaptive Security Appliance ) Stateful appliance However nowadays we dont use ASA much because it is still L4.
-- 
+
+-- Deployment Steps -- 
+
+<img width="1010" height="1716" alt="image" src="https://github.com/user-attachments/assets/b877c113-5869-4ef4-b547-e5bbab15bad4" />
+
+-- First we will 
+
