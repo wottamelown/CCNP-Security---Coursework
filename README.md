@@ -74,6 +74,16 @@ exit
 
 -- Here the command to check the interface IP is " show int ip br " reversed to routers/switches. 
 
+Now Here we will test the internet connectivity by conifguring Default DNS
+
+<img width="1436" height="754" alt="image" src="https://github.com/user-attachments/assets/46c8de6a-88a1-4a2c-a872-e682b7cf8ed2" />
+
+-- For the management-only interfaces, they can be used to manage the management interfaces only, not by data traffic. 
+
+<img width="1436" height="754" alt="image" src="https://github.com/user-attachments/assets/2d713c7e-1af8-4fb8-a71d-6fc13d04dfa5" />
+
+
+
 
 
 
